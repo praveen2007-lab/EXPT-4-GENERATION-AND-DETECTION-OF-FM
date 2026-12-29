@@ -48,11 +48,22 @@ analysis.
  Save the file 
  Execute the code 
  If any Error, correct it in code and execute again 
+# PROGRAM
+<img width="1147" height="1298" alt="image" src="https://github.com/user-attachments/assets/57ebf12a-44ca-4fbe-86e5-edb2fc0941e8" />
+<img width="974" height="1600" alt="image" src="https://github.com/user-attachments/assets/c38d810e-da12-40e5-9115-c616f860ab55" />
 
 # TABULATION 
+<img width="852" height="1600" alt="image" src="https://github.com/user-attachments/assets/0981a577-9677-47fc-852f-c6850c3bd026" />
 
 # CALCULATION 
+<img width="879" height="1600" alt="image" src="https://github.com/user-attachments/assets/88ef0dac-b279-462b-b5e1-4f5c22aaab50" />
+<img width="899" height="1600" alt="image" src="https://github.com/user-attachments/assets/43014029-b5a6-4464-8ab0-c6982e74af43" />
 
 # MODEL GRAPH 
+<img width="911" height="1600" alt="image" src="https://github.com/user-attachments/assets/ee776430-56af-43c2-a58f-0911650d767c" />
+
+# MARK SPLITUP
+<img width="1600" height="1344" alt="image" src="https://github.com/user-attachments/assets/30444276-ff81-4d75-9291-57f6e31a49eb" />
 
 # RESULT
+<img width="1600" height="702" alt="image" src="https://github.com/user-attachments/assets/e1cab3ab-b9f8-44c4-8a5b-0e94d33a489b" />
